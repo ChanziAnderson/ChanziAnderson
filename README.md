@@ -1,48 +1,45 @@
 # Chanzi Anderson Chanzi
 
-**Software Engineer · Automotive & Systems Specialist**
-Building high-performance C++ applications and robust Java backends.
+**Automotive HMI & systems software · Tanzania · UTC+3**
 
-📍 Dodoma & Dar es Salaam, Tanzania · 🌍 Open to remote work and relocation, anywhere
+I build in-car interfaces in C++/Qt, vehicle integrations over CAN, and the
+Go/Java services behind them. I care about tests enough to write them first.
+Most of my work sits in private client repositories; my site has the summary.
 
----
+- 🔭 **Now:** voice tooling for KaypeeOS, an in-car operating system
+- 🧭 **Also building:** [an open, source-cited history archive](https://chanzianderson.github.io/history.html), starting in Tanzania
+- 🌍 **Open to:** remote roles and relocation
+- ✉️ **Reach me:** [chanzianderson5102@icloud.com](mailto:chanzianderson5102@icloud.com)
 
-## Who am I?
+## Client work
 
-I'm a software engineering student and project specialist based in Tanzania, dedicated to the "Apple Standard" of software: where aesthetic beauty meets mathematical precision. My ambition is to engineer the future of automotive technology and enterprise systems, and eventually to contribute to the field as a professor of software testing.
+Code stays with the client. Here is what I owned.
 
-- **Currently focusing on:** high-performance HMI development with Qt Creator, embedded Linux and CAN bus systems
-- **Philosophy:** if it isn't tested via BDD, it isn't finished
+| Client | What I built | Stack |
+|---|---|---|
+| [Xhubantu](https://xhubantu.com) | Guest-access backend for XCom (invitations + QR check-in), shipped with 79 passing tests | TypeScript, PostgreSQL |
+| [KAYPEE Motors](https://kaypeemotors.co.tz) | Consent-gated voice-cloning pipeline for KaypeeOS, the in-car OS | Python, Piper TTS, BDD |
 
-## Technical vault
+## What I can own
 
-| Category | Technologies |
-|---|---|
-| Low-level | C++ (17/20), Rust, C, Qt Framework (QML), CAN bus / SocketCAN |
-| Enterprise backend | Java (Spring Boot), Go, C#, Python |
-| Quality assurance | BDD (Cucumber/Gherkin), JUnit, Selenium, ISTQB standards |
-| Data & cloud | SQL (Oracle/PostgreSQL), NoSQL (MongoDB), Docker, Linux administration |
-| Intelligence | ML integration via Python (TensorFlow) and C++ (TensorRT) |
+- **Automotive HMI** — Qt/QML clusters, live sensor simulation, frame-rate budgets
+- **Vehicle networks** — SocketCAN, message decoding, fault handling, embedded Linux
+- **Backend services** — Go, Java/Spring Boot, PostgreSQL, APIs shared by web and mobile
+- **Quality engineering** — BDD (Cucumber/Gherkin), pytest, JUnit, CI that actually runs
 
-## Featured projects
+## Interests
 
-**Automotive HMI Dashboard**: a digital instrument cluster for performance vehicles.
-*C++, Qt Creator, QML.* Real-time sensor simulation, dynamic "Sport Mode" UI transitions, memory-efficient rendering.
+**Uncovering the history of Africa, starting with Tanzania.** Colonial archives,
+family albums and elders' memory hold pieces of the same story — in different
+languages, in different countries, under different rules. I'm planning an open,
+source-cited archive: oral histories, digitised collections, and linked people,
+places and sources, published Swahili-first and owned by the communities it
+describes.
 
-**Telemetry Backend & Test Suite**: a scalable Java backend for vehicle data with full test coverage.
-*Java, Spring Boot, Cucumber (BDD), Oracle DB.* Gherkin-based test scenarios for edge-case vehicle failures.
+[Read the plan →](https://chanzianderson.github.io/history.html)
 
-**Driver-Awareness ML**: computer vision in the cockpit for driver safety.
-*Python (prototype) / C++ (implementation), OpenCV.* Real-time drowsiness detection with facial landmark tracking.
+## Elsewhere
 
-## Standards
-
-- Test coverage goal: >95%
-- Code review: Clean Code / SOLID principles
-- Learning path: ISO 26262 (automotive functional safety)
-
-## Connect
-
-- 🌐 Website: [chanzianderson.github.io](https://chanzianderson.github.io)
-- 💼 LinkedIn: [linkedin.com/in/chanziandersonchanzi](https://www.linkedin.com/in/chanziandersonchanzi)
-- ✉️ Email: [chanzianderson5102@icloud.com](mailto:chanzianderson5102@icloud.com)
+[Website](https://chanzianderson.github.io) ·
+[LinkedIn](https://www.linkedin.com/in/chanziandersonchanzi) ·
+[Email](mailto:chanzianderson5102@icloud.com)
