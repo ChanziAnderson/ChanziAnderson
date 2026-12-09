@@ -6,19 +6,19 @@ I build in-car interfaces in C++/Qt, vehicle integrations over CAN, and the
 Go/Java services behind them. I care about tests enough to write them first.
 Most of my work sits in private client repositories; my site has the summary.
 
-- 🔭 **Now:** voice tooling for KaypeeOS, an in-car operating system
+- 🔭 **Now:** voice tooling for an in-car operating system
 - 🧭 **Also building:** [an open, source-cited history archive](https://chanzianderson.github.io/history.html), starting in Tanzania
 - 🌍 **Open to:** remote roles and relocation
 - ✉️ **Reach me:** [chanzianderson5102@icloud.com](mailto:chanzianderson5102@icloud.com)
 
 ## Client work
 
-Code stays with the client. Here is what I owned.
+Names, code and links stay with the client. Here is what I owned.
 
-| Client | What I built | Stack |
+| Sector | What I built | Stack |
 |---|---|---|
-| [Xhubantu](https://xhubantu.com) | Guest-access backend for XCom (invitations + QR check-in), shipped with 79 passing tests | TypeScript, PostgreSQL |
-| [KAYPEE Motors](https://kaypeemotors.co.tz) | Consent-gated voice-cloning pipeline for KaypeeOS, the in-car OS | Python, Piper TTS, BDD |
+| Social platform, Tanzania | Guest-access backend for invitations and QR check-in, as one of four developers; 79 tests passing | TypeScript, PostgreSQL |
+| Automotive OS, Tanzania | Consent-gated voice-cloning pipeline for the in-car OS | Python, Piper TTS, BDD |
 
 ## What I can own
 
