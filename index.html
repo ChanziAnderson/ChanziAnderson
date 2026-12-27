@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Family</title>
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--paper:#f6efe2;--ink:#2b2a33;--soft:#625d63;--clay:#a8442a}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:1.05rem/1.6 Georgia,serif}
+header,main,footer{max-width:1200px;margin:auto;padding:0 1.5rem}
+header{padding-top:clamp(3rem,10vw,7rem);padding-bottom:3rem}
+h1{font-size:clamp(3rem,11vw,8rem);line-height:1;font-weight:400}
+h1 em{color:var(--clay)}
+header p{max-width:36rem;margin-top:1.5rem;font-size:1.2rem;color:var(--soft)}
+#members{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:1.25rem}
+.card{font:inherit;color:#fff;text-align:left;border:0;cursor:pointer;min-height:330px;padding:1.5rem;
+  display:flex;flex-direction:column;justify-content:space-between;background:var(--c);
+  border-radius:130px 130px 14px 14px;transition:transform .25s}
+.card:nth-child(even){border-radius:14px 14px 130px 130px;flex-direction:column-reverse}
+.card:hover{transform:translateY(-8px)}
+.card:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.initial{font-size:6rem;line-height:1.3;text-align:center;opacity:.9}
+.label{display:block;text-align:center}
+.label b{display:block;font-size:1.5rem;font-weight:400}
+footer{padding-top:4rem;padding-bottom:3rem;color:var(--soft)}
+dialog{margin:auto;width:min(92vw,620px);max-height:88vh;overflow:auto;border:0;border-top:14px solid var(--c,var(--clay));
+  border-radius:14px;padding:2rem;background:#fffaf0;color:var(--ink)}
+dialog::backdrop{background:#2b2a33bb}
+dialog h2{font-size:2.4rem;font-weight:400;line-height:1.15}
+dialog p{margin:.5rem 0 1.25rem}
+dt{color:var(--soft);font-size:.9rem}
+dd{margin:0 0 .8rem}
+#close{font:inherit;padding:.6rem 1.4rem;border:1px solid var(--ink);border-radius:99px;background:none;color:inherit;cursor:pointer}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Our <em>family</em></h1>
+  <p>The people we come from and the people we come home to. Choose someone to meet them.</p>
+</header>
+<main id="members"></main>
+<footer>Made with love, for all of us.</footer>
+<dialog id="profile" aria-labelledby="name">
+  <h2 id="name"></h2>
+  <p id="role"></p>
+  <p id="bio"></p>
+  <dl id="details"></dl>
+  <button id="close">Close</button>
+</dialog>
+<script>
+// EDIT HERE: one entry per family member. All text below is placeholder.
+// This page is public: avoid full birth dates, addresses and children's details.
+const family = [
+  ["Grandparent", "#7b3f61"], ["Parent one", "#2f5d62"], ["Parent two", "#a8442a"],
+  ["Child one", "#3f5f8a"], ["Child two", "#5f6b2d"], ["Child three", "#8a5a1c"]
+].map(([role, color]) => ({
+  name: "Name here", role, color,
+  bio: "A few sentences about this person.",
+  details: { "Loves": "Add a hobby", "Known for": "Add a story", "Favourite saying": "Add a saying" }
+}));
+
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => {
+  const n = document.createElement(tag);
+  n.textContent = text;
+  if (cls) n.className = cls;
+  return n;
+};
+for (const m of family) {
+  const card = el("button", "", "card");
+  card.style.setProperty("--c", m.color);
+  const label = el("span", "", "label");
+  label.append(el("b", m.name), m.role);
+  const initial = el("span", m.name[0], "initial");
+  initial.setAttribute("aria-hidden", "true");
+  card.append(initial, label);
+  card.onclick = () => {
+    $("name").textContent = m.name;
+    $("role").textContent = m.role;
+    $("bio").textContent = m.bio;
+    $("details").replaceChildren(...Object.entries(m.details).flatMap(([k, v]) => [el("dt", k), el("dd", v)]));
+    $("profile").style.setProperty("--c", m.color);
+    $("profile").showModal();
+  };
+  $("members").append(card);
+}
+$("close").onclick = () => $("profile").close();
+$("profile").onclick = e => { if (e.target === $("profile")) $("profile").close(); };
+</script>
+</body>
+</html>
